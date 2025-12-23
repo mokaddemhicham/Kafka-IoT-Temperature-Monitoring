@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: iot-kafka-consumer
+  kafka:
+    consumer:
+      bootstrap-servers: 192.168.8.152:9092,192.168.8.152:9093,192.168.8.152:9094
+      group-id: iotGroup
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      auto-offset-reset: earliest
+    streams:
+      application-id: iot-data-streams
+      bootstrap-servers: 192.168.8.152:9092,192.168.8.152:9093,192.168.8.152:9094
+      properties:
+        auto.offset.reset: earliest
+
+server:
+  port: 8080

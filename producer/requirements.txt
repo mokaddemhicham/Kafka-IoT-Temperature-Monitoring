@@ -1,0 +1,2 @@
+adafruit-circuitpython-dht==4.0.2
+confluent-kafka==2.3.0
